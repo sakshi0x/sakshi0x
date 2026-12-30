@@ -1,16 +1,27 @@
 ## Hi there 👋
+# Hey, I'm Sakshi! 👋
 
-<!--
-**sakshi0x/sakshi0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Professional | BCA Student
 
-Here are some ideas to get you started:
+I'm currently exploring the world of technology, cybersecurity, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔐 Learning Cybersecurity & Ethical Hacking
+- 🐧 Exploring Linux and Networking
+- 💻 Practicing C, JavaScript and Python
+- 🧪 Building projects and experimenting with new technologies
+- 🎯 Working towards becoming a skilled cybersecurity professional
+
+### Tech I'm Learning
+
+- Programming: C, JavaScript, Python
+- Systems: Linux, Kali Linux
+- Networking: TCP/IP, DNS, HTTP
+- Tools: Git, GitHub, VS Code
+
+### My Philosophy
+
+> Learn. Experiment. Break things (ethically). Understand. Build again.
+
+---
+
+*This is just the beginning.*
